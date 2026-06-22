@@ -1,0 +1,10 @@
+#! /bin/bash
+FILE_EXIST="classwork.log"
+
+if [ -f "$FILE_EXIST" ]; then
+  echo "file found"
+else 
+   echo "file not found"
+
+fi
+
